@@ -1,0 +1,21 @@
+# MobiFall Analytics Dashboard Requirements
+# ==========================================
+
+# Core Data Science Libraries
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Dashboard Framework
+streamlit>=1.29.0
+
+# Machine Learning
+xgboost>=2.0.0
+
+# Utilities

@@ -1,0 +1,10 @@
+sub*
+venv
+sub30/BSC/*
+models
+.streamlit
+*.pyc
+__pycache__
+.venv
+mobifall_master_dataset.csv
+activity_mapping.csv
